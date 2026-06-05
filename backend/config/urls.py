@@ -21,6 +21,8 @@ api_v1 = [
     path("products/", include("apps.products.urls")),
     path("inventory/", include("apps.inventory.urls")),
     path("orders/", include("apps.orders.urls")),
+    # Public, unauthenticated storefront endpoints
+    path("store/", include("apps.products.public_urls")),
 ]
 
 urlpatterns = [
